@@ -139,3 +139,47 @@
 {"d": 16, "k": 2, "n": 224, "orbits": 4, "group_order": 56, "group": "g56_8", "group_is": "C28 x C2", "seconds": 20.0, "lowest_cost": 87, "found_and_verified": false}
 {"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_2", "group_is": "(C4 x C2) : C4", "seconds": 30.0, "lowest_cost": 169, "found_and_verified": false}
 {"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_4", "group_is": "C8 : C4", "seconds": 30.0, "lowest_cost": 189, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_5", "group_is": "(C8 x C2) : C2", "seconds": 30.0, "lowest_cost": 185, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_6", "group_is": "(C2 x C2 x C2) : C4", "seconds": 30.0, "lowest_cost": 185, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_7", "group_is": "(C8 : C2) : C2", "seconds": 30.0, "lowest_cost": 177, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_8", "group_is": "C2 . ((C4 x C2) : C2) = (C2 x C2) . (C4 x C2)", "seconds": 30.0, "lowest_cost": 181, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_9", "group_is": "(C8 x C2) : C2", "seconds": 30.0, "lowest_cost": 192, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_10", "group_is": "Q8 : C4", "seconds": 30.0, "lowest_cost": 188, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_11", "group_is": "(C4 x C4) : C2", "seconds": 30.0, "lowest_cost": 180, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_12", "group_is": "C4 : C8", "seconds": 30.0, "lowest_cost": 177, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_14", "group_is": "C8 : C4", "seconds": 30.0, "lowest_cost": 178, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_15", "group_is": "C4 . D8 = C4 . (C4 x C2)", "seconds": 30.0, "lowest_cost": 175, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_17", "group_is": "C16 : C2", "seconds": 30.0, "lowest_cost": 174, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_18", "group_is": "D32", "seconds": 30.0, "lowest_cost": 195, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_19", "group_is": "QD32", "seconds": 30.0, "lowest_cost": 187, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_20", "group_is": "Q32", "seconds": 30.0, "lowest_cost": 183, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_22", "group_is": "C2 x ((C4 x C2) : C2)", "seconds": 30.0, "lowest_cost": 179, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_23", "group_is": "C2 x (C4 : C4)", "seconds": 30.0, "lowest_cost": 168, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_24", "group_is": "(C4 x C4) : C2", "seconds": 30.0, "lowest_cost": 190, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_25", "group_is": "C4 x D8", "seconds": 30.0, "lowest_cost": 184, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_27", "group_is": "(C2 x C2 x C2 x C2) : C2", "seconds": 30.0, "lowest_cost": 197, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_28", "group_is": "(C4 x C2 x C2) : C2", "seconds": 30.0, "lowest_cost": 195, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_29", "group_is": "(C2 x Q8) : C2", "seconds": 30.0, "lowest_cost": 184, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_30", "group_is": "(C4 x C2 x C2) : C2", "seconds": 30.0, "lowest_cost": 180, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_31", "group_is": "(C4 x C4) : C2", "seconds": 30.0, "lowest_cost": 182, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_32", "group_is": "(C2 x C2) . (C2 x C2 x C2)", "seconds": 30.0, "lowest_cost": 186, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_33", "group_is": "(C4 x C4) : C2", "seconds": 30.0, "lowest_cost": 191, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_34", "group_is": "(C4 x C4) : C2", "seconds": 30.0, "lowest_cost": 197, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_35", "group_is": "C4 : Q8", "seconds": 30.0, "lowest_cost": 175, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_37", "group_is": "C2 x (C8 : C2)", "seconds": 30.0, "lowest_cost": 187, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_39", "group_is": "C2 x D16", "seconds": 30.0, "lowest_cost": 203, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_40", "group_is": "C2 x QD16", "seconds": 30.0, "lowest_cost": 186, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_41", "group_is": "C2 x Q16", "seconds": 30.0, "lowest_cost": 181, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_42", "group_is": "(C8 x C2) : C2", "seconds": 30.0, "lowest_cost": 182, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_43", "group_is": "C8 : (C2 x C2)", "seconds": 30.0, "lowest_cost": 188, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_44", "group_is": "(C2 x Q8) : C2", "seconds": 30.0, "lowest_cost": 184, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_46", "group_is": "C2 x C2 x D8", "seconds": 30.0, "lowest_cost": 197, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_47", "group_is": "C2 x C2 x Q8", "seconds": 30.0, "lowest_cost": 171, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_48", "group_is": "C2 x ((C4 x C2) : C2)", "seconds": 30.0, "lowest_cost": 185, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_49", "group_is": "(C2 x C2 x C2) : (C2 x C2)", "seconds": 30.0, "lowest_cost": 187, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_1", "group_is": "C32", "seconds": 30.0, "lowest_cost": 191, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 7, "group_order": 32, "group": "g32_3", "group_is": "C8 x C4", "seconds": 30.0, "lowest_cost": 176, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 8, "group_order": 28, "group": "g28_1", "group_is": "C7 : C4", "seconds": 30.0, "lowest_cost": 222, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 8, "group_order": 28, "group": "g28_3", "group_is": "D28", "seconds": 30.0, "lowest_cost": 219, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 8, "group_order": 28, "group": "g28_2", "group_is": "C28", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
+{"d": 16, "k": 2, "n": 224, "orbits": 8, "group_order": 28, "group": "g28_4", "group_is": "C14 x C2", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
