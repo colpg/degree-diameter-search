@@ -1,0 +1,123 @@
+{"d": 7, "k": 3, "n": 178, "orbits": 1, "group_order": 178, "group": "g178_1", "group_is": "SmallGroup(178,1)", "seconds": 5.0, "lowest_cost": 40, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 177, "orbits": 3, "group_order": 59, "group": "g59_1", "group_is": "C59", "seconds": 15.0, "lowest_cost": 24, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 178, "orbits": 2, "group_order": 89, "group": "g89_1", "group_is": "C89", "seconds": 10.0, "lowest_cost": 20, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_1", "group_is": "SmallGroup(180,1)", "seconds": 5.0, "lowest_cost": 38, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_2", "group_is": "SmallGroup(180,2)", "seconds": 5.0, "lowest_cost": 34, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_3", "group_is": "SmallGroup(180,3)", "seconds": 5.0, "lowest_cost": 100, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_5", "group_is": "SmallGroup(180,5)", "seconds": 5.0, "lowest_cost": 11, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_6", "group_is": "SmallGroup(180,6)", "seconds": 5.0, "lowest_cost": 8, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_7", "group_is": "SmallGroup(180,7)", "seconds": 5.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_8", "group_is": "SmallGroup(180,8)", "seconds": 5.0, "lowest_cost": 8, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_9", "group_is": "SmallGroup(180,9)", "seconds": 5.0, "lowest_cost": 16, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_10", "group_is": "SmallGroup(180,10)", "seconds": 5.0, "lowest_cost": 16, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_11", "group_is": "SmallGroup(180,11)", "seconds": 5.0, "lowest_cost": 33, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_13", "group_is": "SmallGroup(180,13)", "seconds": 5.0, "lowest_cost": 34, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_14", "group_is": "SmallGroup(180,14)", "seconds": 5.0, "lowest_cost": 32, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_15", "group_is": "SmallGroup(180,15)", "seconds": 5.0, "lowest_cost": 48, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_16", "group_is": "SmallGroup(180,16)", "seconds": 5.0, "lowest_cost": 42, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_17", "group_is": "SmallGroup(180,17)", "seconds": 5.0, "lowest_cost": 102, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_19", "group_is": "SmallGroup(180,19)", "seconds": 5.0, "lowest_cost": 7, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_20", "group_is": "SmallGroup(180,20)", "seconds": 5.0, "lowest_cost": 9, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_21", "group_is": "SmallGroup(180,21)", "seconds": 5.0, "lowest_cost": 2, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_22", "group_is": "SmallGroup(180,22)", "seconds": 5.0, "lowest_cost": 6, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_23", "group_is": "SmallGroup(180,23)", "seconds": 5.0, "lowest_cost": 5, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_25", "group_is": "SmallGroup(180,25)", "seconds": 5.0, "lowest_cost": 9, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_24", "group_is": "SmallGroup(180,24)", "seconds": 5.0, "lowest_cost": 10, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_27", "group_is": "SmallGroup(180,27)", "seconds": 5.0, "lowest_cost": 12, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_26", "group_is": "SmallGroup(180,26)", "seconds": 5.0, "lowest_cost": 8, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_29", "group_is": "SmallGroup(180,29)", "seconds": 5.0, "lowest_cost": 13, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_28", "group_is": "SmallGroup(180,28)", "seconds": 5.0, "lowest_cost": 11, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_30", "group_is": "SmallGroup(180,30)", "seconds": 5.0, "lowest_cost": 10, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_31", "group_is": "SmallGroup(180,31)", "seconds": 5.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_32", "group_is": "SmallGroup(180,32)", "seconds": 5.0, "lowest_cost": 22, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_33", "group_is": "SmallGroup(180,33)", "seconds": 5.0, "lowest_cost": 15, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_34", "group_is": "SmallGroup(180,34)", "seconds": 5.0, "lowest_cost": 20, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_35", "group_is": "SmallGroup(180,35)", "seconds": 5.0, "lowest_cost": 18, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 1, "group_order": 180, "group": "g180_36", "group_is": "SmallGroup(180,36)", "seconds": 5.0, "lowest_cost": 33, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_1", "group_is": "C5 x D18", "seconds": 10.0, "lowest_cost": 11, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_2", "group_is": "C9 x D10", "seconds": 10.0, "lowest_cost": 8, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_3", "group_is": "D90", "seconds": 10.0, "lowest_cost": 23, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_5", "group_is": "C3 x C3 x D10", "seconds": 10.0, "lowest_cost": 4, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_6", "group_is": "C15 x S3", "seconds": 10.0, "lowest_cost": 12, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_7", "group_is": "C3 x D30", "seconds": 10.0, "lowest_cost": 9, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_8", "group_is": "C5 x ((C3 x C3) : C2)", "seconds": 10.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_9", "group_is": "(C15 x C3) : C2", "seconds": 10.0, "lowest_cost": 29, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_4", "group_is": "C90", "seconds": 10.0, "lowest_cost": 20, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 2, "group_order": 90, "group": "g90_10", "group_is": "C30 x C3", "seconds": 10.0, "lowest_cost": 22, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_1", "group_is": "C5 x (C3 : C4)", "seconds": 15.0, "lowest_cost": 16, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_2", "group_is": "C3 x (C5 : C4)", "seconds": 15.0, "lowest_cost": 10, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_3", "group_is": "C15 : C4", "seconds": 15.0, "lowest_cost": 6, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_5", "group_is": "A5", "seconds": 15.0, "lowest_cost": 15, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_6", "group_is": "C3 x (C5 : C4)", "seconds": 15.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_7", "group_is": "C15 : C4", "seconds": 15.0, "lowest_cost": 9, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_8", "group_is": "S3 x D10", "seconds": 15.0, "lowest_cost": 23, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_9", "group_is": "C5 x A4", "seconds": 15.0, "lowest_cost": 12, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_10", "group_is": "C6 x D10", "seconds": 15.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_11", "group_is": "C10 x S3", "seconds": 15.0, "lowest_cost": 12, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_12", "group_is": "D60", "seconds": 15.0, "lowest_cost": 32, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_4", "group_is": "C60", "seconds": 15.0, "lowest_cost": 10, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 3, "group_order": 60, "group": "g60_13", "group_is": "C30 x C2", "seconds": 15.0, "lowest_cost": 12, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 4, "group_order": 45, "group": "g45_1", "group_is": "C45", "seconds": 20.0, "lowest_cost": 22, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 4, "group_order": 45, "group": "g45_2", "group_is": "C15 x C3", "seconds": 20.0, "lowest_cost": 20, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_1", "group_is": "C9 : C4", "seconds": 25.0, "lowest_cost": 24, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_3", "group_is": "(C2 x C2) : C9", "seconds": 25.0, "lowest_cost": 23, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_4", "group_is": "D36", "seconds": 25.0, "lowest_cost": 37, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_6", "group_is": "C3 x (C3 : C4)", "seconds": 25.0, "lowest_cost": 20, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_7", "group_is": "(C3 x C3) : C4", "seconds": 25.0, "lowest_cost": 16, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_9", "group_is": "(C3 x C3) : C4", "seconds": 25.0, "lowest_cost": 23, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_10", "group_is": "S3 x S3", "seconds": 25.0, "lowest_cost": 31, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_11", "group_is": "C3 x A4", "seconds": 25.0, "lowest_cost": 24, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_12", "group_is": "C6 x S3", "seconds": 25.0, "lowest_cost": 26, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_13", "group_is": "C2 x ((C3 x C3) : C2)", "seconds": 25.0, "lowest_cost": 29, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_2", "group_is": "C36", "seconds": 25.0, "lowest_cost": 22, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 5, "group_order": 36, "group": "g36_5", "group_is": "C18 x C2", "seconds": 25.0, "lowest_cost": 23, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 6, "group_order": 30, "group": "g30_1", "group_is": "C5 x S3", "seconds": 30.0, "lowest_cost": 29, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 6, "group_order": 30, "group": "g30_2", "group_is": "C3 x D10", "seconds": 30.0, "lowest_cost": 24, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 6, "group_order": 30, "group": "g30_3", "group_is": "D30", "seconds": 30.0, "lowest_cost": 35, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 6, "group_order": 30, "group": "g30_4", "group_is": "C30", "seconds": 30.0, "lowest_cost": 32, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 9, "group_order": 20, "group": "g20_1", "group_is": "C5 : C4", "seconds": 30.0, "lowest_cost": 52, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 9, "group_order": 20, "group": "g20_3", "group_is": "C5 : C4", "seconds": 30.0, "lowest_cost": 46, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 9, "group_order": 20, "group": "g20_4", "group_is": "D20", "seconds": 30.0, "lowest_cost": 50, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 9, "group_order": 20, "group": "g20_2", "group_is": "C20", "seconds": 30.0, "lowest_cost": 48, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 9, "group_order": 20, "group": "g20_5", "group_is": "C10 x C2", "seconds": 30.0, "lowest_cost": 55, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 10, "group_order": 18, "group": "g18_1", "group_is": "D18", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 10, "group_order": 18, "group": "g18_3", "group_is": "C3 x S3", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 10, "group_order": 18, "group": "g18_4", "group_is": "(C3 x C3) : C2", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 10, "group_order": 18, "group": "g18_2", "group_is": "C18", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 10, "group_order": 18, "group": "g18_5", "group_is": "C6 x C3", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 182, "orbits": 1, "group_order": 182, "group": "g182_1", "group_is": "SmallGroup(182,1)", "seconds": 5.0, "lowest_cost": 17, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 182, "orbits": 1, "group_order": 182, "group": "g182_2", "group_is": "SmallGroup(182,2)", "seconds": 5.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 182, "orbits": 1, "group_order": 182, "group": "g182_3", "group_is": "SmallGroup(182,3)", "seconds": 5.0, "lowest_cost": 44, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 180, "orbits": 12, "group_order": 15, "group": "g15_1", "group_is": "C15", "seconds": 30.0, "lowest_cost": null, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 182, "orbits": 2, "group_order": 91, "group": "g91_1", "group_is": "C91", "seconds": 10.0, "lowest_cost": 16, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 182, "orbits": 7, "group_order": 26, "group": "g26_1", "group_is": "D26", "seconds": 30.0, "lowest_cost": 37, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 183, "orbits": 1, "group_order": 183, "group": "g183_1", "group_is": "SmallGroup(183,1)", "seconds": 5.0, "lowest_cost": 58, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 182, "orbits": 7, "group_order": 26, "group": "g26_2", "group_is": "C26", "seconds": 30.0, "lowest_cost": 36, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_1", "group_is": "SmallGroup(184,1)", "seconds": 5.0, "lowest_cost": 84, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_3", "group_is": "SmallGroup(184,3)", "seconds": 5.0, "lowest_cost": 102, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 183, "orbits": 3, "group_order": 61, "group": "g61_1", "group_is": "C61", "seconds": 15.0, "lowest_cost": 34, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_4", "group_is": "SmallGroup(184,4)", "seconds": 5.0, "lowest_cost": 36, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_5", "group_is": "SmallGroup(184,5)", "seconds": 5.0, "lowest_cost": 36, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_6", "group_is": "SmallGroup(184,6)", "seconds": 5.0, "lowest_cost": 103, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_7", "group_is": "SmallGroup(184,7)", "seconds": 5.0, "lowest_cost": 34, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_9", "group_is": "SmallGroup(184,9)", "seconds": 5.0, "lowest_cost": 37, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_10", "group_is": "SmallGroup(184,10)", "seconds": 5.0, "lowest_cost": 64, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 1, "group_order": 184, "group": "g184_11", "group_is": "SmallGroup(184,11)", "seconds": 5.0, "lowest_cost": 37, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 2, "group_order": 92, "group": "g92_1", "group_is": "C23 : C4", "seconds": 10.0, "lowest_cost": 24, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 2, "group_order": 92, "group": "g92_3", "group_is": "D92", "seconds": 10.0, "lowest_cost": 29, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 2, "group_order": 92, "group": "g92_2", "group_is": "C92", "seconds": 10.0, "lowest_cost": 26, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 2, "group_order": 92, "group": "g92_4", "group_is": "C46 x C2", "seconds": 10.0, "lowest_cost": 24, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 4, "group_order": 46, "group": "g46_1", "group_is": "D46", "seconds": 20.0, "lowest_cost": 32, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 4, "group_order": 46, "group": "g46_2", "group_is": "C46", "seconds": 20.0, "lowest_cost": 26, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 185, "orbits": 5, "group_order": 37, "group": "g37_1", "group_is": "C37", "seconds": 25.0, "lowest_cost": 48, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 184, "orbits": 8, "group_order": 23, "group": "g23_1", "group_is": "C23", "seconds": 30.0, "lowest_cost": 48, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 1, "group_order": 186, "group": "g186_1", "group_is": "SmallGroup(186,1)", "seconds": 5.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 1, "group_order": 186, "group": "g186_2", "group_is": "SmallGroup(186,2)", "seconds": 5.0, "lowest_cost": 40, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 1, "group_order": 186, "group": "g186_3", "group_is": "SmallGroup(186,3)", "seconds": 5.0, "lowest_cost": 22, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 1, "group_order": 186, "group": "g186_4", "group_is": "SmallGroup(186,4)", "seconds": 5.0, "lowest_cost": 26, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 1, "group_order": 186, "group": "g186_5", "group_is": "SmallGroup(186,5)", "seconds": 5.0, "lowest_cost": 44, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 2, "group_order": 93, "group": "g93_1", "group_is": "C31 : C3", "seconds": 10.0, "lowest_cost": 16, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 2, "group_order": 93, "group": "g93_2", "group_is": "C93", "seconds": 10.0, "lowest_cost": 24, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 3, "group_order": 62, "group": "g62_1", "group_is": "D62", "seconds": 15.0, "lowest_cost": 27, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 3, "group_order": 62, "group": "g62_2", "group_is": "C62", "seconds": 15.0, "lowest_cost": 16, "found_and_verified": false}
+{"d": 7, "k": 3, "n": 186, "orbits": 6, "group_order": 31, "group": "g31_1", "group_is": "C31", "seconds": 30.0, "lowest_cost": 36, "found_and_verified": false}

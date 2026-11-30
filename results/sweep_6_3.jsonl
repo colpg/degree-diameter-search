@@ -1,0 +1,13 @@
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_2", "group_is": "C3 x (C5 : C4)", "seconds": 4.0, "lowest_cost": 8, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_3", "group_is": "C15 : C4", "seconds": 4.0, "lowest_cost": 15, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_1", "group_is": "C5 x (C3 : C4)", "seconds": 4.0, "lowest_cost": 8, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_6", "group_is": "C3 x (C5 : C4)", "seconds": 4.0, "lowest_cost": 4, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_7", "group_is": "C15 : C4", "seconds": 4.0, "lowest_cost": 9, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_5", "group_is": "A5", "seconds": 4.0, "lowest_cost": 5, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_9", "group_is": "C5 x A4", "seconds": 4.0, "lowest_cost": 0, "found_and_verified": true}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_8", "group_is": "S3 x D10", "seconds": 4.0, "lowest_cost": 12, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_10", "group_is": "C6 x D10", "seconds": 4.0, "lowest_cost": 10, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_11", "group_is": "C10 x S3", "seconds": 4.0, "lowest_cost": 7, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_12", "group_is": "D60", "seconds": 4.0, "lowest_cost": 17, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_4", "group_is": "C60", "seconds": 4.0, "lowest_cost": 14, "found_and_verified": false}
+{"d": 6, "k": 3, "n": 120, "orbits": 2, "group_order": 60, "group": "g60_13", "group_is": "C30 x C2", "seconds": 4.0, "lowest_cost": 15, "found_and_verified": false}
